@@ -1,0 +1,13 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.20
+aiosqlite>=0.20.0
+yt-dlp>=2025.3.31
+faster-whisper>=1.1.1
+opencv-python-headless>=4.11.0
+google-genai>=1.10.0
+pytest>=8.3.0
+httpx>=0.28.0
